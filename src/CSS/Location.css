@@ -1,0 +1,82 @@
+.layout {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 90px;
+  width: 100%;
+  background: #f4f9fc;
+  min-height: 100vh;
+}
+
+/* LEFT PANEL */
+.location-list {
+  width: 250px;
+  background: #fff;
+  padding: 15px;
+  border-right: 1px solid #ddd;
+}
+
+.location-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.location-item:hover {
+  background: #f1f1f1;
+}
+
+.location-item.active {
+  background: #d9f3ff;
+}
+
+.circle {
+  width: 35px;
+  height: 35px;
+  background: #6c63ff;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* RIGHT PANEL */
+.location-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 20px;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.tabs span {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.tabs .active {
+  border-bottom: 3px solid #29a9e1;
+  color: #29a9e1;
+  font-weight: 600;
+}
+
+/* Table */
+.table-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.table th {
+  font-size: 12px;
+}

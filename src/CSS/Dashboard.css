@@ -1,0 +1,75 @@
+.layout {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 90px;
+  padding: 20px;
+  width: 100%;
+  background: #f4f9fc;
+  min-height: 100vh;
+}
+
+/* Top cards */
+.card-box {
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-box p {
+  font-size: 12px;
+  margin: 0;
+}
+
+.card-box h2 {
+  margin: 0;
+}
+
+/* Colors */
+.blue {
+  background: linear-gradient(45deg, #3da5f4, #1f7edb);
+}
+
+.green {
+  background: linear-gradient(45deg, #2ecc71, #27ae60);
+}
+
+.orange {
+  background: linear-gradient(45deg, #f39c12, #e67e22);
+}
+
+.pink {
+  background: linear-gradient(45deg, #ff5f8d, #ff2e63);
+}
+
+.dark {
+  background: linear-gradient(45deg, #6c757d, #495057);
+}
+
+.purple {
+  background: linear-gradient(45deg, #8e44ad, #6f42c1);
+}
+
+/* Panels */
+.panel {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  height: 250px;
+  text-align: center;
+}
+
+.panel h6 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.empty {
+  color: #999;
+  margin-top: 60px;
+}
